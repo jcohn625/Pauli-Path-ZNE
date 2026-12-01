@@ -1,0 +1,26 @@
+{
+  "completed": true,
+  "iterations": 300,
+  "optimizer_success": false,
+  "gradient_tolerance_met": false,
+  "maximum_cap_drifts": {
+    "training": 2.5091040356528538e-14,
+    "held_out": 0.0
+  },
+  "coherent_cap_drifts": {
+    "training": 0.0,
+    "held_out": 0.0
+  },
+  "cap_check_passed": true,
+  "reference_is_exact": false,
+  "test_evaluated_only_after_training": true,
+  "provenance": {
+    "/Users/jcohn/Documents/ChatGPT/Pauli Path ZNE/experiments/heisenberg20_compilation/size_scaling_t2_l6/N80_train40_trotter/settings.json": "9ac65c9b5ee88fbd7cd63c5f3f428b1b1a033643e3e52b4e6dbf64ba6bc791ba",
+    "/Users/jcohn/Documents/ChatGPT/Pauli Path ZNE/experiments/heisenberg20_compilation/size_scaling_t2_l6/N80_train40_trotter/dataset.json": "686609756ebf0cb4d8495a53cfe1211822b4ebf0ff48fd9b537e33e5d236094e",
+    "/Users/jcohn/Documents/ChatGPT/Pauli Path ZNE/experiments/heisenberg20_compilation/size_scaling_t2_l6/N80_train40_trotter/results.json": "d54eb5b56072f9c0a8efc2393ca64a645fd965ec40cbafb856a2f00b9fcdcd14",
+    "/Users/jcohn/Documents/ChatGPT/Pauli Path ZNE/experiments/heisenberg20_compilation/size_scaling_t2_l6/N80_train40_trotter/fresh_test.json": "409d948dd326373030bb6b4a7f33806dca07ba0cba3e16c0f7429117d800cb90",
+    "/Users/jcohn/Documents/ChatGPT/Pauli Path ZNE/experiments/heisenberg20_compilation/size_scaling_t2_l6/N80_train40_trotter/training_gradient_controls.json": "fb29135a6821d24df302941d90de2381314e3f45c7b85365d4785757e3ffc17d",
+    "/Users/jcohn/Documents/ChatGPT/Pauli Path ZNE/experiments/heisenberg20_compilation/train80_t2_l6_train40.py": "0454d54b486c8bb314022098680a7ae36cf68142869dffff5c1a46cb4929865c",
+    "/Users/jcohn/Documents/ChatGPT/Pauli Path ZNE/experiments/heisenberg20_compilation/train40_t2_l6.py": "7262be1f8f303c25d29db11f48cb8829bc6484c8c5bfe66ea1457159fcbd3429"
+  }
+}

@@ -32,6 +32,8 @@ from fit_zne_compare import run_zne_fit_compare
 5. [Command-Line Appendix](docs/command-line.md)
 6. [Repository Map](docs/repository-map.md)
 7. [MPS/PEPS Installation, Residual Corrections, and Ratio/Q Usage](docs/tensor-network-methods.md)
+8. [Compressed 60-qubit Heisenberg Circuit and Fidelity Summary](circuits/heisenberg60_t2_l6/README.md)
+9. [Compressed 80-qubit Heisenberg Circuit: 300-Iteration Result](circuits/heisenberg80_t2_l6/README.md)
 
 ## Tensor-network workflows
 

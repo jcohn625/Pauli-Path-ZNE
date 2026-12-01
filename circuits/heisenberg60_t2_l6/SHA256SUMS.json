@@ -1,0 +1,23 @@
+{
+  "README.md": "b536b07b4bc6078f06624f6748492b2aa55ec0d5093671ed922cb48eb54ea202",
+  "block.qasm": "5be3961b4a20ef142d5f7764cd5fed81db53add683560ddf75df947ec76ee093",
+  "circuit.json": "9d2808b75b629e4647cd24a29e09c2573c50f3afa026c38c36cad0b7af662e40",
+  "circuit.py": "60144c6388a052a2373ccb7417e63cf4598fab9a92392c87dfd58027f3338e83",
+  "evidence/dataset.json": "4fcecb6ba7fdf2070cf8db08c7d3ad4c9884937acd69871d0cfc560f856a810a",
+  "evidence/export_validation.json": "5244b405ec4307621c73b376fc86339bc66a6ad8230c8f81a970f7bc6a149f92",
+  "evidence/fresh_test.json": "c2b7242bcff2c1f6548c5c84b52871f53b4976daf81502c802ce92d73f9c475c",
+  "evidence/progress.csv": "d32848990b90913164e4fe820e4f13daeca31e4b59c2112928afbf17d7a4633a",
+  "evidence/t2_t4_t6_all_fidelities.csv": "ef97e7736d200089833b98d6cf54113cdfd469cde4369d13773ac559c6d696b5",
+  "evidence/t2_t4_t6_convergence.csv": "b9292488adb4c73fedc89a7b8c28dcc2de7475058f2f6aa6ae2a749a46869022",
+  "evidence/t2_t4_t6_summary.json": "cf12bc17d58b7214c86e536973ca0b89092f16bfe7f4d705010e5b4c62d8afe6",
+  "evidence/t8_adaptive_decision.json": "e215c81b65baa8c28c964eaac881b3c0b00d8eab8c6ab6eb3b1674f75197deb8",
+  "evidence/t8_fidelities.csv": "5072fbb75d2a243b148b8f8a0409f838b1ee79fb014497c80bc345020723fe36",
+  "evidence/t8_state_diagnostics.csv": "a068742a526b093487169d6520d2f48a4088d8713c379aff01a5b69497a30a03",
+  "evidence/t8_summary.json": "e0be32acf3497f1af53e674e98244f87bf673e4e019e60973f18cbf14b700b5b",
+  "evidence/training_comparison.png": "77eb216ffdbdeb9dbd89b9ac5d637e73fe822f4a657b2d13a88077b18916db02",
+  "evidence/training_gradient_controls.json": "e567456190babf0d708f7d398167bb240cc8296c8535ffed5d33d4e81c73229a",
+  "evidence/training_results.json": "0b4e20d4a88e6322db2ec5fb5d8792682e55951e9ec30c3d4a073d95a7b15b9d",
+  "fidelity_through_t8.png": "3d327eab4f87c9e8a1f074b76aa59ddec5b6f1c5fcdd8f1bef24d4b14a237ce7",
+  "gates.csv": "0d878f93a684579d1cd251689342b0f5e32ac089c3cd8d6ea2b7e24df8a11559",
+  "summary.json": "e58d7f656bed62fdfd616ae817d3576139235556b1c231a551228b6e4ddc3f78"
+}

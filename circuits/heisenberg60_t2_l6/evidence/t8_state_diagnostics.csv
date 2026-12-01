@@ -1,0 +1,5 @@
+kind,cap,dt,origin,seconds,peak_bond,endpoint_max_bond,norm_before_normalization,discarded_weight_sum
+circuit,1024,,/Users/jcohn/Documents/ChatGPT/Pauli Path ZNE/experiments/heisenberg20_compilation/size_scaling_t2_l6/N60_train40_warm200/repeated_singlet/circuit_cap1024_k3.pkl,8.262963707791641,1024,1024,0.9999999879095398,2.4181247290677725e-08
+circuit,2048,,/Users/jcohn/Documents/ChatGPT/Pauli Path ZNE/experiments/heisenberg20_compilation/size_scaling_t2_l6/N60_train40_warm200/repeated_singlet/circuit_cap2048_k3.pkl,41.053254208061844,2048,2048,0.9999999999967367,6.91824375567115e-12
+reference,1024,0.025,Singlet product at t0,485.20742508303374,1024,1024,0.9999999951976507,9.612210185031488e-09
+reference,2048,0.025,/Users/jcohn/Documents/ChatGPT/Pauli Path ZNE/experiments/heisenberg20_compilation/size_scaling_t2_l6/N60_train40_warm200/repeated_singlet/reference_dt0.025_cap2048_k3.pkl,1233.742427290883,2048,2048,1.0000000000036446,3.1694646906869467e-12

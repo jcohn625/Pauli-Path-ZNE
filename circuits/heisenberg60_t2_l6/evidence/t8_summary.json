@@ -1,0 +1,73 @@
+{
+  "n": 60,
+  "t": 8,
+  "applications": 4,
+  "source": "/Users/jcohn/Documents/ChatGPT/Pauli Path ZNE/experiments/heisenberg20_compilation/size_scaling_t2_l6/N60_train40_warm200/results.json",
+  "source_sha256": "0b4e20d4a88e6322db2ec5fb5d8792682e55951e9ec30c3d4a073d95a7b15b9d",
+  "initial_state": "30 nearest-neighbor singlets",
+  "fidelity": 0.998419902630303,
+  "cap_diagnostics": {
+    "lower_cap": 1024,
+    "higher_cap": 2048,
+    "main_fidelity": 0.998419902630303,
+    "circuit_cap_movement": 3.0570453501965744e-08,
+    "reference_cap_movement": 5.6267934755993565e-08,
+    "circuit_state_infidelity": 3.669737103084714e-08,
+    "reference_state_infidelity": 4.6313158530431053e-08
+  },
+  "timestep_fidelity_movement_at_reference_cap2048": 1.8359753550800662e-07,
+  "reference_dt": 0.025,
+  "highest_circuit_cap": 2048,
+  "highest_reference_cap": 2048,
+  "cap4096_checked": false,
+  "tolerance_fidelity_movement": 1e-06,
+  "cap_check_passed": true,
+  "timestep_check_passed": true,
+  "reference_is_exact": false,
+  "state_diagnostics": [
+    {
+      "kind": "circuit",
+      "cap": 1024,
+      "dt": null,
+      "origin": "/Users/jcohn/Documents/ChatGPT/Pauli Path ZNE/experiments/heisenberg20_compilation/size_scaling_t2_l6/N60_train40_warm200/repeated_singlet/circuit_cap1024_k3.pkl",
+      "seconds": 8.262963707791641,
+      "peak_bond": 1024,
+      "endpoint_max_bond": 1024,
+      "norm_before_normalization": 0.9999999879095398,
+      "discarded_weight_sum": 2.4181247290677725e-08
+    },
+    {
+      "kind": "circuit",
+      "cap": 2048,
+      "dt": null,
+      "origin": "/Users/jcohn/Documents/ChatGPT/Pauli Path ZNE/experiments/heisenberg20_compilation/size_scaling_t2_l6/N60_train40_warm200/repeated_singlet/circuit_cap2048_k3.pkl",
+      "seconds": 41.053254208061844,
+      "peak_bond": 2048,
+      "endpoint_max_bond": 2048,
+      "norm_before_normalization": 0.9999999999967367,
+      "discarded_weight_sum": 6.91824375567115e-12
+    },
+    {
+      "kind": "reference",
+      "cap": 1024,
+      "dt": 0.025,
+      "origin": "Singlet product at t0",
+      "seconds": 485.20742508303374,
+      "peak_bond": 1024,
+      "endpoint_max_bond": 1024,
+      "norm_before_normalization": 0.9999999951976507,
+      "discarded_weight_sum": 9.612210185031488e-09
+    },
+    {
+      "kind": "reference",
+      "cap": 2048,
+      "dt": 0.025,
+      "origin": "/Users/jcohn/Documents/ChatGPT/Pauli Path ZNE/experiments/heisenberg20_compilation/size_scaling_t2_l6/N60_train40_warm200/repeated_singlet/reference_dt0.025_cap2048_k3.pkl",
+      "seconds": 1233.742427290883,
+      "peak_bond": 2048,
+      "endpoint_max_bond": 2048,
+      "norm_before_normalization": 1.0000000000036446,
+      "discarded_weight_sum": 3.1694646906869467e-12
+    }
+  ]
+}
