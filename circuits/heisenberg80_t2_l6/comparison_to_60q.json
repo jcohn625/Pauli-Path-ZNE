@@ -1,0 +1,54 @@
+{
+  "note": "Different optimization histories: N60 uses 200 refinement steps after its original optimized fit; N80 uses 300 total steps from Trotter. Both use 40 training, 10 validation and 20 fresh test inputs.",
+  "n60": {
+    "training": {
+      "mean_state_fidelity": 0.9995390332603916,
+      "coherent_fidelity": 0.9995372090900029,
+      "worst_state_fidelity": 0.9993455448578755
+    },
+    "validation": {
+      "mean_state_fidelity": 0.9994888801499092,
+      "coherent_fidelity": 0.9994864848532153,
+      "worst_state_fidelity": 0.9993874254728837
+    },
+    "fresh_test": {
+      "mean_state_fidelity": 0.9995059181912399,
+      "coherent_fidelity": 0.9994998248509582,
+      "worst_state_fidelity": 0.9993383502389629
+    }
+  },
+  "n80": {
+    "training": {
+      "mean_state_fidelity": 0.9993526489364093,
+      "coherent_fidelity": 0.9993497483582388,
+      "worst_state_fidelity": 0.999137671023923
+    },
+    "validation": {
+      "mean_state_fidelity": 0.9992861933423356,
+      "coherent_fidelity": 0.9992776848261132,
+      "worst_state_fidelity": 0.9990894988427381
+    },
+    "fresh_test": {
+      "mean_state_fidelity": 0.9993116911833944,
+      "coherent_fidelity": 0.9993022170987335,
+      "worst_state_fidelity": 0.99912787052792
+    }
+  },
+  "n80_minus_n60_percentage_points": {
+    "training": {
+      "mean_state_fidelity": -0.018638432398232485,
+      "coherent_fidelity": -0.018746073176412192,
+      "worst_state_fidelity": -0.02078738339524877
+    },
+    "validation": {
+      "mean_state_fidelity": -0.020268680757362656,
+      "coherent_fidelity": -0.020880002710210732,
+      "worst_state_fidelity": -0.029792663014560627
+    },
+    "fresh_test": {
+      "mean_state_fidelity": -0.01942270078455488,
+      "coherent_fidelity": -0.0197607752224771,
+      "worst_state_fidelity": -0.02104797110429324
+    }
+  }
+}

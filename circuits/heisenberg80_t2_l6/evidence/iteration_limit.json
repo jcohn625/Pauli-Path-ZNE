@@ -1,0 +1,11 @@
+{
+  "requested_total_iterations": 300,
+  "original_iteration_limit": 2000,
+  "training_pid": 87004,
+  "preserve_optimizer_trajectory_until_stop": true,
+  "stage": "complete",
+  "stopped_at_iteration": 300,
+  "signal": "SIGINT",
+  "inverse_hessian_preserved_after_stop": false,
+  "evaluation_optimizer_steps": 0
+}

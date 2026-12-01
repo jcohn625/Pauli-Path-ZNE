@@ -1,0 +1,127 @@
+{
+  "rows": [
+    {
+      "n": 80,
+      "t": 2.0,
+      "steps": 6,
+      "pattern": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+      "cap": 256,
+      "reference": {
+        "pattern": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+        "n": 80,
+        "t": 2.0,
+        "dt": 0.05,
+        "cap": 512,
+        "norm_before_normalization": 1.0000000000002607,
+        "seconds": 1.972240624949336,
+        "stats": {
+          "svd_sectors": 32815,
+          "qr_sectors": 28647,
+          "gates": 9520,
+          "splits": 9520,
+          "discarded_weight_sum": 5.240252676229154e-14,
+          "max_discarded_weight": 2.2204460492501e-16,
+          "max_bond": 148,
+          "max_multiplets": 43
+        },
+        "method": "Fourth-order Suzuki, reduced SU(2) MPS"
+      },
+      "amplitude_real": -0.7680299854477779,
+      "amplitude_imag": -0.32896567515259734,
+      "fidelity": 0.6980884739755181,
+      "forward_seconds": 0.2649753331206739,
+      "backward_seconds": 0.3178427091334015,
+      "gradient_checks": [
+        {
+          "parameter": 0,
+          "analytic": 0.2161014943735733,
+          "numeric": 0.21610149382733643,
+          "absolute_error": 5.462368612985102e-10
+        },
+        {
+          "parameter": 120,
+          "analytic": -0.05030320791442103,
+          "numeric": -0.050303207727031556,
+          "absolute_error": 1.8738947199503642e-10
+        },
+        {
+          "parameter": 239,
+          "analytic": 0.3145322084693828,
+          "numeric": 0.31453220844523955,
+          "absolute_error": 2.4143242960406042e-11
+        }
+      ],
+      "diagnostics": {
+        "forward_seconds": 0.26424770802259445,
+        "planning_seconds": 0.0,
+        "replay_amplitude_error": 0.0,
+        "maximum_full_bond": 166,
+        "discarded_relative_sum": 0.0,
+        "reverse_tape_operations": 77948,
+        "gradient_method": "Native reverse through reduced SU2 QR/SVD; rank choices fixed locally"
+      }
+    },
+    {
+      "n": 80,
+      "t": 2.0,
+      "steps": 6,
+      "pattern": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+      "cap": 512,
+      "reference": {
+        "pattern": "SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS",
+        "n": 80,
+        "t": 2.0,
+        "dt": 0.05,
+        "cap": 512,
+        "norm_before_normalization": 1.0000000000002607,
+        "seconds": 1.972240624949336,
+        "stats": {
+          "svd_sectors": 32815,
+          "qr_sectors": 28647,
+          "gates": 9520,
+          "splits": 9520,
+          "discarded_weight_sum": 5.240252676229154e-14,
+          "max_discarded_weight": 2.2204460492501e-16,
+          "max_bond": 148,
+          "max_multiplets": 43
+        },
+        "method": "Fourth-order Suzuki, reduced SU(2) MPS"
+      },
+      "amplitude_real": -0.7680299854477831,
+      "amplitude_imag": -0.32896567515259767,
+      "fidelity": 0.6980884739755264,
+      "forward_seconds": 0.2523420830257237,
+      "backward_seconds": 0.3016453750897199,
+      "gradient_checks": [
+        {
+          "parameter": 0,
+          "analytic": 0.21610149437357573,
+          "numeric": 0.21610149382733643,
+          "absolute_error": 5.462393037891644e-10
+        },
+        {
+          "parameter": 120,
+          "analytic": -0.050303207914421694,
+          "numeric": -0.050303207727031556,
+          "absolute_error": 1.873901381288512e-10
+        },
+        {
+          "parameter": 239,
+          "analytic": 0.31453220846938695,
+          "numeric": 0.31453220844523955,
+          "absolute_error": 2.4147406296748386e-11
+        }
+      ],
+      "diagnostics": {
+        "forward_seconds": 0.2521582921035588,
+        "planning_seconds": 0.0,
+        "replay_amplitude_error": 0.0,
+        "maximum_full_bond": 166,
+        "discarded_relative_sum": 0.0,
+        "reverse_tape_operations": 77948,
+        "gradient_method": "Native reverse through reduced SU2 QR/SVD; rank choices fixed locally"
+      }
+    }
+  ],
+  "fidelity_drift": 8.326672684688674e-15
+}

@@ -1,0 +1,127 @@
+{
+  "rows": [
+    {
+      "n": 80,
+      "t": 2.0,
+      "steps": 6,
+      "pattern": "TTSTSTSSTTTTSTSTTSTTSSTST",
+      "cap": 256,
+      "reference": {
+        "pattern": "TTSTSTSSTTTTSTSTTSTTSSTST",
+        "n": 80,
+        "t": 2.0,
+        "dt": 0.05,
+        "cap": 512,
+        "norm_before_normalization": 1.0000000000003346,
+        "seconds": 2.1900496250018477,
+        "stats": {
+          "svd_sectors": 34015,
+          "qr_sectors": 30094,
+          "gates": 9520,
+          "splits": 9520,
+          "discarded_weight_sum": 2.5979218776221087e-14,
+          "max_discarded_weight": 2.2204460492501607e-16,
+          "max_bond": 168,
+          "max_multiplets": 51
+        },
+        "method": "Fourth-order Suzuki, reduced SU(2) MPS"
+      },
+      "amplitude_real": 0.7681707820624025,
+      "amplitude_imag": 0.46679922531090634,
+      "fidelity": 0.8079878671652253,
+      "forward_seconds": 0.267311624949798,
+      "backward_seconds": 0.33288220805116,
+      "gradient_checks": [
+        {
+          "parameter": 0,
+          "analytic": 0.24520207785615575,
+          "numeric": 0.24520207767553256,
+          "absolute_error": 1.8062318307698888e-10
+        },
+        {
+          "parameter": 120,
+          "analytic": -0.048197047849205255,
+          "numeric": -0.048197048391207524,
+          "absolute_error": 5.420022694546667e-10
+        },
+        {
+          "parameter": 239,
+          "analytic": 0.21690904714588893,
+          "numeric": 0.216909047306979,
+          "absolute_error": 1.6109005795961195e-10
+        }
+      ],
+      "diagnostics": {
+        "forward_seconds": 0.2671141668688506,
+        "planning_seconds": 0.0,
+        "replay_amplitude_error": 0.0,
+        "maximum_full_bond": 196,
+        "discarded_relative_sum": 0.0,
+        "reverse_tape_operations": 82599,
+        "gradient_method": "Native reverse through reduced SU2 QR/SVD; rank choices fixed locally"
+      }
+    },
+    {
+      "n": 80,
+      "t": 2.0,
+      "steps": 6,
+      "pattern": "TTSTSTSSTTTTSTSTTSTTSSTST",
+      "cap": 512,
+      "reference": {
+        "pattern": "TTSTSTSSTTTTSTSTTSTTSSTST",
+        "n": 80,
+        "t": 2.0,
+        "dt": 0.05,
+        "cap": 512,
+        "norm_before_normalization": 1.0000000000003346,
+        "seconds": 2.1900496250018477,
+        "stats": {
+          "svd_sectors": 34015,
+          "qr_sectors": 30094,
+          "gates": 9520,
+          "splits": 9520,
+          "discarded_weight_sum": 2.5979218776221087e-14,
+          "max_discarded_weight": 2.2204460492501607e-16,
+          "max_bond": 168,
+          "max_multiplets": 51
+        },
+        "method": "Fourth-order Suzuki, reduced SU(2) MPS"
+      },
+      "amplitude_real": 0.7681707820624009,
+      "amplitude_imag": 0.4667992253109039,
+      "fidelity": 0.8079878671652205,
+      "forward_seconds": 0.2923267500009388,
+      "backward_seconds": 0.3500600829720497,
+      "gradient_checks": [
+        {
+          "parameter": 0,
+          "analytic": 0.24520207785615228,
+          "numeric": 0.24520207767553256,
+          "absolute_error": 1.8061971363003693e-10
+        },
+        {
+          "parameter": 120,
+          "analytic": -0.04819704784920531,
+          "numeric": -0.048197048391207524,
+          "absolute_error": 5.420022139435154e-10
+        },
+        {
+          "parameter": 239,
+          "analytic": 0.21690904714588824,
+          "numeric": 0.216909047306979,
+          "absolute_error": 1.6109075184900234e-10
+        }
+      ],
+      "diagnostics": {
+        "forward_seconds": 0.29211345803923905,
+        "planning_seconds": 0.0,
+        "replay_amplitude_error": 0.0,
+        "maximum_full_bond": 196,
+        "discarded_relative_sum": 0.0,
+        "reverse_tape_operations": 82599,
+        "gradient_method": "Native reverse through reduced SU2 QR/SVD; rank choices fixed locally"
+      }
+    }
+  ],
+  "fidelity_drift": 4.773959005888173e-15
+}

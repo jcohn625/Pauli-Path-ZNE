@@ -1,0 +1,22 @@
+{
+  "README.md": "dcdcb5a3b964f3a1a5c05447f512b7d9ba3ed2ea2761a6946075b7d95906a83c",
+  "block.qasm": "2240d1288dd352ecd7bb6931d604b3b2824efd823c66464ac55027bf1dbee429",
+  "circuit.json": "a7a197ccc8fba01a637c6484458622213e4458b7695a21ad0fe0355f2b6d8801",
+  "circuit.py": "f224050e3a63fbf3ea3066558893091091a3db9b2fe6ecd31f9ab1745cf8b6bc",
+  "comparison_to_60q.json": "d2a0d3f1c24a5d576eb61178a4ecdca30a00dd1878600c1898a5b1e02341dc74",
+  "evidence/completion.json": "d32ad32f6fd05ad9e97e82f5158b72288c1734446d866fcb0df0576de7d12bec",
+  "evidence/dataset.json": "686609756ebf0cb4d8495a53cfe1211822b4ebf0ff48fd9b537e33e5d236094e",
+  "evidence/export_validation.json": "5753ec77bce8a90a6b2755e52f34adb9260233e387ef4fc18e80eb998f913d3d",
+  "evidence/fresh_test.json": "409d948dd326373030bb6b4a7f33806dca07ba0cba3e16c0f7429117d800cb90",
+  "evidence/initial_cap_check_mixed.json": "0c48bce02cb8b77a05330615d82fd2ff1b8df9ecbf9e38f403e51e084a6da502",
+  "evidence/initial_cap_check_singlets.json": "c634c33be8b582f27b02df20087d6cc0e9ca8c429684562925cf400dbd0533fa",
+  "evidence/iteration_limit.json": "99187fe38b09173150f02fd5ee6292f339b7dd8bdec4a725ba301b4583efd897",
+  "evidence/progress.csv": "705ec2f451983f3c99e9ade464467021e51e3c0ca6f665129e02a611aef203c4",
+  "evidence/report.txt": "b80b32edb02dfc7c8f784c229e763495c0f3a229a4f47ea300b490eee3d3f880",
+  "evidence/settings.json": "9ac65c9b5ee88fbd7cd63c5f3f428b1b1a033643e3e52b4e6dbf64ba6bc791ba",
+  "evidence/training_gradient_controls.json": "fb29135a6821d24df302941d90de2381314e3f45c7b85365d4785757e3ffc17d",
+  "evidence/training_results.json": "d54eb5b56072f9c0a8efc2393ca64a645fd965ec40cbafb856a2f00b9fcdcd14",
+  "gates.csv": "e8fc079e187e3f8bebdc4414364138c09d896acb8476f7604ea74c8c133a47bd",
+  "summary.json": "5a693bb49e9ecb2781abdc06545ba0bf9124a1f66fd23f75605584292979d97d",
+  "training_comparison.png": "a82b76a789f6b68454735710ed4c33eba2a4e54ca49dc54d67fa043d445dcadd"
+}

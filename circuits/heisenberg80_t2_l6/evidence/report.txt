@@ -1,0 +1,18 @@
+N80 t2 SIX-LAYER BLOCK: 40-STATE TROTTER-INITIALIZED FIT
+
+474 gates, 240 mirror-tied parameters; six (odd, even) layers.
+Initial phi=1/6 radians; BFGS coherent objective, print every 25 accepted steps.
+40 training, 10 validation, 20 fresh test inputs; reflection-orbit disjoint.
+Training cap256/check512; fourth-order Suzuki references dt0.05 cap512.
+Iterations 300 of 300; User stopped training at 300 accepted iterations; saved checkpoint evaluated without further optimization.
+Final loss 0.0006502516418; gradient L2 0.002235066795; infinity 0.0003979723344
+
+TROTTER -> OPTIMIZED (same inputs in each row):
+training40: mean state 78.2065350% -> 99.9352649%; coherent 61.7194263% -> 99.9349748%; final worst state 99.9137671%
+validation10: mean state 78.3633657% -> 99.9286193%; coherent 60.3645591% -> 99.9277685%; final worst state 99.9089499%
+fresh_test20: mean state 78.4043993% -> 99.9311691%; coherent 63.3036131% -> 99.9302217%; final worst state 99.9127871%
+
+Maximum individual-fidelity changes cap256->512: {'training': 2.5091040356528538e-14, 'held_out': 0.0}
+Coherent-score changes cap256->512: {'training': 0.0, 'held_out': 0.0}
+Coherent score is a sampled average-overlap diagnostic, not full process fidelity.
+References are finite. No repeated-block or hardware checks included.
