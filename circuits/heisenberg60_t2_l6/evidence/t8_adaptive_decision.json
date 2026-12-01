@@ -1,0 +1,13 @@
+{
+  "need4096": false,
+  "initial_diagnostics": {
+    "lower_cap": 1024,
+    "higher_cap": 2048,
+    "main_fidelity": 0.998419902630303,
+    "circuit_cap_movement": 3.0570453501965744e-08,
+    "reference_cap_movement": 5.6267934755993565e-08,
+    "circuit_state_infidelity": 3.669737103084714e-08,
+    "reference_state_infidelity": 4.6313158530431053e-08
+  },
+  "tolerance": 1e-06
+}

@@ -1,0 +1,48 @@
+{
+  "n": 60,
+  "initial_state": "Product of singlets on(0,1),(2,3),...,(58,59)",
+  "source": "/Users/jcohn/Documents/ChatGPT/Pauli Path ZNE/experiments/heisenberg20_compilation/size_scaling_t2_l6/N60_train40_warm200/results.json",
+  "source_sha256": "0b4e20d4a88e6322db2ec5fb5d8792682e55951e9ec30c3d4a073d95a7b15b9d",
+  "reference": "Independent fourth-order Suzuki dt0.025 cap2048; finite reference",
+  "fidelity": "Normalized |<exp(-i 2k H) psi0 | Ublock^k psi0>|^2",
+  "one_block_training_control_error": 3.2862601528904634e-14,
+  "rows": [
+    {
+      "k": 1,
+      "t": 2,
+      "fidelity": 0.9997076960046974,
+      "circuit_cap1024_to2048_fidelity_movement": 0.0,
+      "reference_cap1024_to2048_fidelity_movement": 0.0,
+      "reference_dt005_to0025_fidelity_movement": 2.0937253153441304e-08,
+      "circuit_state_infidelity": 0.0,
+      "reference_cap_state_infidelity": 0.0,
+      "reference_dt_state_infidelity": 6.3935523542113515e-12,
+      "circuit_norm": 1.0000000000000167
+    },
+    {
+      "k": 2,
+      "t": 4,
+      "fidelity": 0.9994593962465367,
+      "circuit_cap1024_to2048_fidelity_movement": 0.0,
+      "reference_cap1024_to2048_fidelity_movement": 0.0,
+      "reference_dt005_to0025_fidelity_movement": 3.0428889630229605e-08,
+      "circuit_state_infidelity": 0.0,
+      "reference_cap_state_infidelity": 0.0,
+      "reference_dt_state_infidelity": 2.1426194152240896e-11,
+      "circuit_norm": 1.0000000000000402
+    },
+    {
+      "k": 3,
+      "t": 6,
+      "fidelity": 0.998978937016033,
+      "circuit_cap1024_to2048_fidelity_movement": 4.234390615920347e-13,
+      "reference_cap1024_to2048_fidelity_movement": 5.324629626102251e-13,
+      "reference_dt005_to0025_fidelity_movement": 9.981903204003828e-08,
+      "circuit_state_infidelity": 7.105427357601002e-15,
+      "reference_cap_state_infidelity": 7.105427357601002e-15,
+      "reference_dt_state_infidelity": 3.9157344033924346e-11,
+      "circuit_norm": 1.0000000000000842
+    }
+  ],
+  "reference_is_exact": false
+}

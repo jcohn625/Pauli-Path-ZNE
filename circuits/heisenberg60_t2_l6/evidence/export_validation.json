@@ -1,0 +1,14 @@
+{
+  "source_parameters_match": true,
+  "gate_count": 354,
+  "parameter_count": 180,
+  "geometry_and_reflection_checked": true,
+  "qasm_gate_matrix_max_absolute_error": 8.95090418262362e-16,
+  "qasm_global_phase_correction_applied": true,
+  "qasm_repetitions_checked": [
+    1,
+    4
+  ],
+  "singlet_preparation_checked": true,
+  "validation_scope": "Artifact serialization and two-qubit QASM decomposition; recorded 60-qubit fidelity runs were not repeated."
+}
